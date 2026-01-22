@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+}
+.all{
+    text-align: center;
+    font-size: 50px;
+}
+.surat{
+    display: flex;
+    gap: 10%;
+}
+.x{
+    display: flex;
+    justify-content: space-between;
+    gap: 3%;
+}
+.tt{
+    text-align: center;
+    font-size: 50px;
+}
+.zz{
+    display: flex;
+    justify-content: space-between;
+    gap: 3%;
+}
+.ab{
+    display: flex;
+    justify-content: space-between;
+    width: 60%;
+    margin: auto;
+}
+.abb{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+    font-size: 60px;
+}
+.abduu{
+   display: flex;
+    justify-content: space-between;
+    width: 90%;
+    height: 80%;
+    margin: auto;
+    font-size: 40px 
+}
+.suuu{
+    width: 90%;
+    margin: auto;
+    
+}
+.suuu img {
+    width: 100%;
+}
+.ronaldo{
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 120%;
+}
