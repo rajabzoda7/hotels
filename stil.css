@@ -30,11 +30,11 @@
     margin: auto;
 }
 .abb{
-    display: flex;
-    justify-content: space-between;
-    width: 90%;
-    margin: auto;
-    font-size: 60px;
+            display: flex;
+            justify-content: space-between;
+            width: 90%;
+            margin: auto;
+            font-size: 40px;
 }
 .abduu{
    display: flex;
@@ -42,7 +42,7 @@
     width: 90%;
     height: 80%;
     margin: auto;
-    font-size: 40px 
+    font-size: 30px 
 }
 .suuu{
     width: 90%;
@@ -56,4 +56,8 @@
     display: flex;
     justify-content: space-evenly;
     font-size: 120%;
+}
+button{
+    color: brown;
+    background-color: aliceblue;
 }
